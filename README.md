@@ -1,6 +1,6 @@
-# SAP BDC Finance 360 — Public (anonymous) build
+# SAP BDC Finance — Public (anonymous) build
 
-A static, no-login public build of the SAP BDC Finance 360 dashboard, deployed to
+A static, no-login public build of the SAP BDC Finance dashboard, deployed to
 GitHub Pages. Dashboards render from a **point-in-time data snapshot** (no Snowflake
 connection, no credentials in the browser). The app opens on
 Executive Dashboard; Ask Cortex is the first sidebar page.
@@ -36,6 +36,6 @@ npx vite preview                  # or: python3 -m http.server -d dist
 ## Deploy
 
 Push to `main` → `.github/workflows/deploy.yml` builds with
-`BASE_PATH=/finance-360-public/` and publishes `dist/` to GitHub Pages.
+`BASE_PATH=/sap-bdc-finance-public/` and publishes `dist/` to GitHub Pages.
 
 No secrets are stored in this repo. It contains only synthetic SAP demo data.

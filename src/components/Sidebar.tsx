@@ -75,7 +75,7 @@ export default function Sidebar({ activePage, onNavigate }: SidebarProps) {
           className="h-7 w-auto self-start"
         />
         <span className="text-lg font-bold tracking-tight text-white">
-          SAP BDC Finance 360
+          SAP BDC Finance
         </span>
       </div>
 
